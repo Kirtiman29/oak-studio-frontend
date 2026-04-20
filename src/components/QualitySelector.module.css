@@ -1,0 +1,78 @@
+.wrapper {
+  display: grid;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.label {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.helper {
+  margin: 4px 0 0;
+  color: var(--text-faint);
+  font-size: 0.86rem;
+}
+
+.group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.option {
+  appearance: none;
+  border: 1px solid rgba(229, 212, 195, 0.92);
+  border-radius: 20px;
+  padding: 16px 14px;
+  background: rgba(255, 255, 255, 0.78);
+  display: grid;
+  gap: 6px;
+  text-align: left;
+  color: var(--text-soft);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.option:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 106, 0, 0.28);
+  box-shadow: 0 16px 28px rgba(141, 97, 58, 0.08);
+}
+
+.optionActive {
+  color: var(--text);
+  border-color: rgba(255, 106, 0, 0.32);
+  background:
+    linear-gradient(180deg, rgba(255, 237, 226, 0.98), rgba(255, 248, 242, 0.96));
+  box-shadow:
+    0 0 0 4px rgba(255, 106, 0, 0.08),
+    0 18px 32px rgba(141, 97, 58, 0.08);
+}
+
+.optionLabel {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.optionDescription {
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 720px) {
+  .group {
+    grid-template-columns: 1fr;
+  }
+}

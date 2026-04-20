@@ -1,0 +1,188 @@
+.header {
+  display: grid;
+  gap: 24px;
+  padding: 26px 28px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(18px);
+}
+
+.brandRow,
+.navRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.logoShell {
+  width: 72px;
+  height: 72px;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(255, 122, 47, 0.16), rgba(239, 90, 34, 0.12));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+}
+
+.kicker {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 1.4rem + 1.6vw, 3rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+  color: var(--text);
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  max-width: 60ch;
+  color: var(--text-soft);
+}
+
+.profileWrap {
+  display: grid;
+  gap: 12px;
+  justify-items: end;
+}
+
+.modelPill {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 248, 242, 0.96);
+  border: 1px solid rgba(255, 106, 0, 0.16);
+  color: var(--text-soft);
+  font-weight: 700;
+}
+
+.profile {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(227, 209, 194, 0.9);
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #ff8b3a, #ef5a22);
+  color: white;
+}
+
+.avatarIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.profileName,
+.profileRole {
+  margin: 0;
+}
+
+.profileName {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.profileRole {
+  color: var(--text-faint);
+  font-size: 0.84rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.navItem {
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(227, 209, 194, 0.88);
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--text-soft);
+  font-weight: 700;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease;
+}
+
+.navItem:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 106, 0, 0.22);
+  box-shadow: 0 14px 26px rgba(141, 97, 58, 0.08);
+  color: var(--text);
+}
+
+.navItemActive {
+  color: white;
+  border: none;
+  background: linear-gradient(135deg, #ff7a2f 0%, #ef5a22 100%);
+  box-shadow: 0 16px 28px rgba(239, 90, 34, 0.24);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+@media (max-width: 980px) {
+  .brandRow,
+  .navRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .profileWrap {
+    justify-items: start;
+  }
+
+  .meta {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .header {
+    padding: 22px;
+  }
+
+  .brand {
+    flex-direction: column;
+  }
+}
